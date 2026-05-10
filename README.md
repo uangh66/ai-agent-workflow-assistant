@@ -1,2 +1,34 @@
-# ai-agent-workflow-assistant
-A lightweight AI Agent workflow demo for task planning, coding assistance and result review.
+# AI Agent Workflow Assistant
+
+本项目用于测试 AI Agent 在个人开发、学习和资料处理场景中的工作流能力，主要包括任务理解、需求拆解、代码生成、内容整理和结果审校等环节。
+
+## 项目背景
+
+日常开发和学习中，经常需要处理大量技术文档、代码问题和方案设计。传统方式需要人工检索、整理、调试和反复修改，效率较低。该项目尝试使用大模型 API 构建一个轻量级 Agent 工作流，帮助完成从需求分析到结果输出的自动化流程。
+
+## 核心流程
+
+1. Planner Agent：理解用户目标，拆解任务步骤
+2. Executor Agent：根据子任务生成代码、文案或结构化内容
+3. Reviewer Agent：检查输出结果，发现逻辑问题并提出修改建议
+4. Finalizer Agent：整合最终结果，输出可用内容
+
+## 当前功能
+
+- 任务自动拆解
+- 代码生成与调试辅助
+- 文档总结与结构化整理
+- 输出结果自检
+- 模拟多 Agent 协作流程
+
+## 使用场景
+
+- AI 辅助编程
+- 技术文档整理
+- 学习资料总结
+- 小型自动化脚本生成
+- API 调用和 Agent 工作流测试
+
+## 后续计划
+
+后续计划接入更长上下文和更低成本的模型 API，用于测试复杂任务、多轮对话、批量处理和长链路推理能力。
